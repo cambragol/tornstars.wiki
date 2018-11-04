@@ -1,0 +1,23 @@
+== FEATURES ==
+
+Base on the High-View model roadmap ( see ["Architecture"] )
+
+Here the following proposed features breakdown
+
+["Career management"]
+
+
+
+
+== Features Inventory ==
+
+The following documents guides the features baseline definition for the next release:
+
+=== Revised on 2007-08-28 ===
+
+Features list for baseline are described in this document: :attachment:EOC_US_Features_List_V1.pdf
+
+== Existing documents' assessment ==
+
+=== Revised on 2007-08-22 ===
+Status and freshness assessment of existing design documents found so far through various sources :attachment:filelist_jon.xls  
