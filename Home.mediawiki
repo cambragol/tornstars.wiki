@@ -6,13 +6,13 @@ As Cal said to his teammates: "This is our new home." :)
 = TORN STARS Project Wiki =
 ["News"]
 
-["Developers Environment"]
+[[Developers Environment]]
 
 ["Project"]
 
 ["Action Items"]
 
-["Architecture"]
+[[Architecture]]
 
 ["Programming"]
 
