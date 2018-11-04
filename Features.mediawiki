@@ -1,10 +1,10 @@
 == FEATURES ==
 
-Base on the High-View model roadmap ( see ["Architecture"] )
+Base on the High-View model roadmap ( see [[Architecture]] )
 
 Here the following proposed features breakdown
 
-["Career management"]
+[[Career management]]
 
 
 
