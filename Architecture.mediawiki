@@ -1,0 +1,19 @@
+= ARCHITECTURE =
+This section holds the revised architecture and models that support the current ["Project"]
+
+== Global Architecture ==
+The global Architecture give a Top-Down Approach of the whole EoC Domain.  ( : attachment:Global_Model_V1_JB.pdf )
+
+Original EoC Architecture has been reversed-engineered from the POG Help Manual  ( : attachment:pog_help.chm )
+
+Online Models Repository web site can be found at: TO BE DETERMINED
+
+[[comment(jacquelin | added on 2007-09-04)]] The HTML documentation tree structure has been packed in the following archive (2.2Mb .RAR file): : attachment:html_doc.rar
+
+The beginnings of various diagrams for the key parts of the system can be found at:http://joco.dyndns.org/tornstars/ This area uses diagrams based on UML.
+
+== Features ==
+Feature list are shown here: ["Features"]
+
+== Current Scope ==
+The scope covered by the current iteration is described in ["Scope"]
