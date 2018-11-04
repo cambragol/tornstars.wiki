@@ -1,0 +1,4 @@
+[[PageOutline(1)]]
+
+= how much memory does TS take =
+Test indicate the 11.5 version of TS uses about 245MB.  This is a case where the H/W requirements of the original game have grown with better textures and more ambitious scripts.
